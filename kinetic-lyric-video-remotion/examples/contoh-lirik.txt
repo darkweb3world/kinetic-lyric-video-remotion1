@@ -1,0 +1,4 @@
+# lirik polos: satu baris lirik per baris, butuh --duration
+aku cuma ingin bilang
+dengarkan suaraku malam ini
+tulis namamu di kolom pesan
