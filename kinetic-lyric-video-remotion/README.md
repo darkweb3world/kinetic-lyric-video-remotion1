@@ -28,7 +28,7 @@ Vertikal 9:16 · 1080x1920 · 30 fps · 17 jenis adegan · lirik lagu apa saja
 Kirim kalimat ini ke agent kamu (Claude Code, Opencode, Antigravity, dll.). Agent akan mengikuti protokol di `SKILL.md` sendiri, tanpa perlu `git clone` manual:
 
 ```text
-Baca https://raw.githubusercontent.com/darkweb3world/kinetic-lyric-video-remotion1/main/SKILL.md lalu ikuti instruksinya untuk install atau update skill kinetic-lyric-video-remotion.
+Baca https://raw.githubusercontent.com/darkweb3world/kinetic-lyric-video-remotion1/main/kinetic-lyric-video-remotion/SKILL.md lalu ikuti instruksinya untuk install atau update skill kinetic-lyric-video-remotion.
 ```
 
 ### Opsi 2: claude.ai (web / app)
@@ -38,12 +38,8 @@ Unduh [`dist/kinetic-lyric-video-remotion.skill`](./dist/kinetic-lyric-video-rem
 ### Opsi 3: Manual
 
 ```bash
-# dengan git
-git clone --depth 1 https://github.com/darkweb3world/kinetic-lyric-video-remotion1.git ~/.claude/skills/kinetic-lyric-video-remotion
-
-# tanpa git
-curl -fsSLO https://raw.githubusercontent.com/darkweb3world/kinetic-lyric-video-remotion1/main/install.py
-python3 install.py            # otomatis memilih folder skill agent yang ada
+curl -fsSL https://raw.githubusercontent.com/darkweb3world/kinetic-lyric-video-remotion1/main/kinetic-lyric-video-remotion/install.py -o install.py
+python3 install.py            # otomatis memilih folder skill agent yang ada; jalankan lagi untuk update
 ```
 
 ---

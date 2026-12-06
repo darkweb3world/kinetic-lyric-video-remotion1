@@ -8,22 +8,25 @@ description: >-
 
 Mengubah **audio + lirik bertimestamp** menjadi video vertikal 1080x1920, 30 fps, sekitar 1 adegan per detik, bergaya "editor motion": pembuka dan penutup hitam, latar pucat di tengah, dan tiap kata lirik diberi metafora tampilan aplikasi. Konsepnya berlaku untuk lagu apa pun.
 
-Repo: `https://github.com/darkweb3world/kinetic-lyric-video-remotion1`
+Repo: `https://github.com/darkweb3world/kinetic-lyric-video-remotion1` (skill di subfolder `kinetic-lyric-video-remotion/`)
 
 ---
 
 ## Protokol self-install & update (agent tidak perlu menyuruh user clone manual)
 
-Jika user meminta **install** atau **update** skill ini, atau menempelkan URL raw `SKILL.md` ini:
+Skill ini berada di subfolder `kinetic-lyric-video-remotion/` di dalam repo. Jika user meminta **install** atau **update**, atau menempelkan URL raw `SKILL.md` ini:
 
 1. **Cari folder skill**, urutan: `~/.claude/skills/kinetic-lyric-video-remotion`, `~/.agents/skills/kinetic-lyric-video-remotion`, `~/.config/opencode/skills/kinetic-lyric-video-remotion`, `~/.gemini/config/skills/kinetic-lyric-video-remotion`, lalu `.claude/skills/…` atau `.agents/skills/…` di workspace. Jika belum ada, pakai root skill milik agent yang sedang aktif (default `~/.claude/skills/kinetic-lyric-video-remotion`).
-2. **Pasang atau perbarui**:
-   - `<dir>/.git` ada → `git -C "<dir>" pull --ff-only origin main`
-   - `git` ada dan `<dir>` belum ada → `git clone --depth 1 https://github.com/darkweb3world/kinetic-lyric-video-remotion1.git "<dir>"`
-   - tanpa git → unduh `https://raw.githubusercontent.com/darkweb3world/kinetic-lyric-video-remotion1/main/install.py` lalu jalankan `python3 install.py --dir "<dir>"` (mengunduh ZIP dan mengekstrak, hanya pustaka standar Python)
+2. **Pasang atau perbarui** dengan pemasang resmi (perintah sama untuk install dan update):
+   ```bash
+   curl -fsSL https://raw.githubusercontent.com/darkweb3world/kinetic-lyric-video-remotion1/main/kinetic-lyric-video-remotion/install.py -o /tmp/klv-install.py
+   python3 /tmp/klv-install.py --dir "<dir>"
+   ```
+   (Windows: unduh file yang sama lalu `python install.py --dir "<dir>"`.) Pemasang mengambil repo lewat git bila ada, selain itu lewat ZIP, lalu menyalin **isi subfolder** ke `<dir>`.
+   Manual tanpa pemasang: `git clone --depth 1 https://github.com/darkweb3world/kinetic-lyric-video-remotion1.git /tmp/klv` lalu salin isi `/tmp/klv/kinetic-lyric-video-remotion/` ke `<dir>`. **Jangan** clone repo langsung ke `<dir>`, karena SKILL.md akan terselip satu folder lebih dalam.
 3. **Verifikasi**: pastikan `<dir>/SKILL.md` dan `<dir>/assets/templates/remotion-starter/src/scenes.tsx` ada, jalankan `python3 -I <dir>/scripts/doctor.py`, lalu laporkan hasilnya singkat (siap atau apa yang kurang).
 
-Di claude.ai (web/app) agent tidak bisa memasang dari URL. User mengunggah file `dist/kinetic-lyric-video-remotion.skill` dari repo sebagai skill.
+Di claude.ai (web/app) agent tidak bisa memasang dari URL. User mengunggah file `dist/kinetic-lyric-video-remotion.skill` (di subfolder skill) sebagai skill.
 
 ---
 
